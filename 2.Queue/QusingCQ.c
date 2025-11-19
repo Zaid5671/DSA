@@ -8,7 +8,7 @@ int front = -1;
 int rear = -1;
 
 int isFull() {
-    if ((front == 0 && rear == MAX_SIZE - 1) || (rear == (front - 1) % (MAX_SIZE - 1))) {
+    if ((rear + 1) % MAX_SIZE == front) {
         return 1;
         }
     return 0;
